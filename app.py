@@ -279,14 +279,14 @@ st.divider()
 with st.expander("About the Model and Its Limitations"):
 
     st.write(
-        "This application uses a depth-6 decision tree trained "
+        "This application basically uses a depth 6 decision tree trained "
         "on historical personal loan application data. "
-        "The classification cutoff was selected by maximizing "
+        "Also the classification cutoff was selected by maximizing "
         "the F1-score on validation data."
     )
 
     st.write(
-        "Missing income and FICO scores are replaced with "
+        "Also: missing income and FICO scores are replaced with "
         "the medians calculated from the training data."
     )
 
@@ -297,12 +297,12 @@ with st.expander("About the Model and Its Limitations"):
 
     st.write(
         "Predictions and expected payouts are estimates, "
-        "not guaranteed outcomes. Model performance may change "
+        "and are not guaranteed outcomes. Also model performance may change "
         "over time as applicant characteristics and lending "
         "criteria change."
     )
 
     st.caption(
-        "Educational demonstration only. Not intended for "
+        "This is for educational demonstration only. This is not intended for "
         "actual lending decisions. Use hypothetical applicant information."
     )

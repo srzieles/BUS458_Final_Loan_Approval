@@ -2,6 +2,10 @@
 
 **Sean Zieles - NC State University**
 
+## Live Streamlit Application
+
+[Click here to access the interactive Loan Approval and Lender Matching Dashboard](https://bus458-final-loan-approval.streamlit.app)
+
 ## Project Overview
 
 This project basically uses machine learning to predict personal loan approval probabilities and determine which lender should be recommended for each applicant to maximize expected revenue.

@@ -38,10 +38,10 @@ medians = metadata["imputation_medians"]
 feature_columns = metadata["feature_columns"]
 
 st.title("Loan Approval and Lender Matching Dashboard")
-st.write("BUS 458 Final Project | Sean Zieles")
+st.write("BUS 458 Final Project - Sean Zieles")
 
 st.markdown(
-    "This application estimates loan approval probabilities "
+    "This application basically estimates loan approval probabilities "
     "across three lenders and recommends the lender that "
     "maximizes expected revenue per applicant."
 )
